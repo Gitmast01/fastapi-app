@@ -125,6 +125,7 @@ def report_build():
 
     response = requests.post(report_url, json=report_payload, headers=api_headers)
     full_report = response.json()
+    print(full_report)
     print("Report Fetched - Successfully👍")
     camps_extraction(full_report)
 
